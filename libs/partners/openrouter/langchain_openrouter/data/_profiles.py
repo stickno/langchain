@@ -501,6 +501,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "anthropic/claude-opus-4.1": {
         "name": "Claude Opus 4.1 (latest)",
+        "status": "deprecated",
         "release_date": "2025-08-05",
         "last_updated": "2025-08-05",
         "open_weights": False,
@@ -1594,7 +1595,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "last_updated": "2026-12-14",
         "open_weights": True,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 393216,
+        "max_output_tokens": 384000,
         "text_inputs": True,
         "image_inputs": True,
         "audio_inputs": False,
@@ -1668,6 +1669,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "google/gemini-2.5-flash-image": {
         "name": "Nano Banana",
+        "status": "deprecated",
         "release_date": "2025-10-02",
         "last_updated": "2025-10-02",
         "open_weights": False,
@@ -1722,6 +1724,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "google/gemini-2.5-pro-preview": {
         "name": "Gemini 2.5 Pro Preview 06-05",
+        "status": "deprecated",
         "release_date": "2025-06-05",
         "last_updated": "2025-06-05",
         "open_weights": False,
@@ -1818,6 +1821,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "google/gemini-3-pro-image-preview": {
         "name": "Nano Banana Pro Preview",
+        "status": "deprecated",
         "release_date": "2025-11-20",
         "last_updated": "2025-11-20",
         "open_weights": False,
@@ -1867,6 +1871,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "google/gemini-3.1-flash-image-preview": {
         "name": "Nano Banana 2 Preview",
+        "status": "deprecated",
         "release_date": "2026-02-26",
         "last_updated": "2026-02-26",
         "open_weights": False,
@@ -1960,6 +1965,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "google/gemini-3.1-flash-lite-preview": {
         "name": "Gemini 3.1 Flash Lite Preview",
+        "status": "deprecated",
         "release_date": "2026-03-03",
         "last_updated": "2026-03-03",
         "open_weights": False,
@@ -2149,6 +2155,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "google/gemini-3.6-flash": {
         "name": "Gemini 3.6 Flash",
+        "status": "deprecated",
         "release_date": "2026-07-21",
         "last_updated": "2026-07-21",
         "open_weights": False,
@@ -2187,6 +2194,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "google/gemini-3.7-flash": {
         "name": "Gemini 3.7 Flash",
+        "status": "deprecated",
         "release_date": "2026-08-13",
         "last_updated": "2026-08-13",
         "open_weights": False,
@@ -4477,6 +4485,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "openai/gpt-4.1-mini": {
         "name": "GPT-4.1 mini",
+        "status": "deprecated",
         "release_date": "2025-04-14",
         "last_updated": "2025-04-14",
         "open_weights": False,
@@ -6156,6 +6165,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "openai/gpt-audio": {
         "name": "GPT-Audio",
+        "status": "deprecated",
         "release_date": "2025-08-28",
         "last_updated": "2025-08-28",
         "open_weights": False,
@@ -6178,6 +6188,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
     },
     "openai/gpt-audio-mini": {
         "name": "GPT-Audio Mini",
+        "status": "deprecated",
         "release_date": "2025-10-06",
         "last_updated": "2025-10-06",
         "open_weights": False,
@@ -8448,7 +8459,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "video_outputs": False,
         "reasoning_output": True,
         "tool_calling": False,
-        "structured_output": False,
+        "structured_output": True,
         "attachment": False,
         "temperature": True,
         "tool_call_streaming": True,
@@ -8792,7 +8803,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "video_outputs": False,
         "reasoning_output": True,
         "tool_calling": True,
-        "structured_output": False,
+        "structured_output": True,
         "attachment": True,
         "temperature": True,
         "tool_call_streaming": True,
@@ -9518,7 +9529,7 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "last_updated": "2026-09-14",
         "open_weights": False,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 393216,
+        "max_output_tokens": 943718,
         "text_inputs": True,
         "image_inputs": True,
         "audio_inputs": False,
